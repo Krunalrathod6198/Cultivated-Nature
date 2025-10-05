@@ -1,0 +1,28 @@
+body {
+    background-image: url('2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+
+
+.box {
+    height: 500px;
+    width: 400px;
+    background-color: transparent;
+    backdrop-filter: blur(2px);
+    border: 3px solid rgb(119, 165, 176);
+    border-radius: 30px;
+    border-color: rgba(0, 0, 0, 0.305);
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow:  5px 5px 5px #8f979962;
+}
+#ico{
+    font-size: 30px;
+
+}
